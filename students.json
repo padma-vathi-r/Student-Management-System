@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "Padma",
+    "age": 22,
+    "course": "AI",
+    "email": "padma@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "nani",
+    "age": 22,
+    "course": "Data Science",
+    "email": "nani@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "vishnu",
+    "age": 26,
+    "course": " QA testing",
+    "email": "vishnu@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "laksme",
+    "age": 27,
+    "course": "Web Dev",
+    "email": "laksme@gmail.com"
+  },
+  {
+    "id": 5,
+    "name": "Monika",
+    "age": 24,
+    "course": "Saap",
+    "email": "monika@gmail.com"
+  },
+  {
+    "id": 6,
+    "name": "Madhiha",
+    "age": 23,
+    "course": "AI",
+    "email": "madhiha@gmail.com"
+  },
+  {
+    "id": 7,
+    "name": "Jeri",
+    "age": 22,
+    "course": "Data Science",
+    "email": "jeri@gmail.com"
+  },
+  {
+    "id": 8,
+    "name": "Vijay",
+    "age": 30,
+    "course": "Web Dev",
+    "email": "vijay@gmail.com"
+  },
+  {
+    "id": 10,
+    "name": "kavin",
+    "age": 20,
+    "course": "AI",
+    "email": "kavin@gmail.com"
+  },
+  {
+    "id": 11,
+    "name": "kabir",
+    "age": 19,
+    "course": "ai",
+    "email": "kabir@gmail.com"
+  },
+  {
+    "id": 12,
+    "name": "sara",
+    "age": 22,
+    "course": "ai",
+    "email": "sara@gmail.com"
+  }
+]

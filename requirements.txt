@@ -1,0 +1,6 @@
+# Packages for the Student Management API
+# Install with:  pip install -r requirements.txt
+
+fastapi>=0.100      # the web framework
+uvicorn>=0.23       # the server that runs the app
+pydantic>=2.0       # data validation (comes with fastapi; version 2 is needed for model_dump() and pattern=)
